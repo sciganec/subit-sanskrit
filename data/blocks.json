@@ -1,0 +1,17 @@
+{
+  "description": "Phonological blocks: 0=vowels, 1=stops, 2=semivowels+fricatives, 3=ayogavāha+reserved",
+  "labels": [
+    0,0,0,0,0,0,0,0,0,0,0,0,0,
+    0,0,0,0,0,0,0,0,
+    1,1,1,1,1,
+    1,1,1,1,1,
+    1,1,1,1,1,
+    1,1,1,1,1,
+    1,1,1,1,1,
+    2,2,2,2,
+    2,2,2,2,
+    3,3,3,3,
+    3,3,3,3,
+    3,3
+  ]
+}

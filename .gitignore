@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+data/W_total.npy        # може бути великим; якщо хочете зберігати, приберіть з .gitignore
+results/
+*.log
+.DS_Store
